@@ -1,0 +1,4 @@
+config,accuracy,wrong,not_found,any_evidence,all_evidence
+baseline (all filings top 5),0.30,0.20,0.50,0.56,0.34
+best (filtered top 5),0.38,0.18,0.44,0.78,0.52
+best10 (filtered top 10),0.38,0.22,0.40,0.84,0.70

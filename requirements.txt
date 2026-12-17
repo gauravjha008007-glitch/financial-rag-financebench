@@ -1,0 +1,10 @@
+numpy
+pandas
+pyarrow
+datasets
+pymupdf
+sentence-transformers
+rank_bm25
+statsmodels
+groq
+streamlit

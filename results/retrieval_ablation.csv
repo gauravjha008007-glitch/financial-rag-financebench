@@ -1,0 +1,7 @@
+method,recall@1,recall@5,recall@10,mrr@20
+"Dense, all filings",0.160,0.393,0.493,0.265
+"Dense, filtered",0.327,0.593,0.700,0.447
+"BM25, filtered",0.107,0.213,0.253,0.155
+"Hybrid RRF, filtered",0.160,0.260,0.360,0.217
+"Hybrid + rerank, filtered",0.187,0.360,0.460,0.265
+"Dense + rerank, filtered",0.233,0.527,0.713,0.369

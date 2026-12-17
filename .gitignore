@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.env
+*.log
+data/
+*.npy
+*.parquet
+*.pdf
